@@ -174,7 +174,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `rating` | number |  |
 | `currency` | string |  |
 | `in_stock` | boolean |  |
-| `was_price` | object |  |
+| `was_price` | null |  |
 | `store_name` | string |  |
 | `description` | string |  |
 | `location_id` | string |  |
@@ -327,7 +327,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].rating` | number |  |
 | `results[].currency` | string |  |
 | `results[].sponsored` | boolean |  |
-| `results[].was_price` | object |  |
+| `results[].was_price` | null |  |
 | `results[].store_name` | string |  |
 | `results[].location_id` | string |  |
 | `results[].review_count` | integer |  |
