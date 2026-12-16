@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Kroger Product API](#kroger-product-api) | `/v2/kroger/product` | 2 | Read one Kroger product by UPC. The sheet uses the same default store as search. You get the shelf price and the previous price when Kroger shows one. |
-| [Kroger Search API](#kroger-search-api) | `/v2/kroger/search` | 2 | Search Kroger groceries by keyword and page the results. Prices come from the default pickup store returned in the response. A location id you pass is not applied. |
+| [Kroger Product API](#kroger-product-api) | `/v2/kroger/product` | 200 | Read one Kroger product by UPC. The sheet uses the same default store as search. You get the shelf price and the previous price when Kroger shows one. |
+| [Kroger Search API](#kroger-search-api) | `/v2/kroger/search` | 200 | Search Kroger groceries by keyword and page the results. Prices come from the default pickup store returned in the response. A location id you pass is not applied. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Kroger product by UPC. The sheet uses the same default store as search. You get the shelf price and the previous price when Kroger shows one.
 
-`GET | POST https://api.piloterr.com/v2/kroger/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/kroger/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -187,7 +187,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Kroger groceries by keyword and page the results. Prices come from the default pickup store returned in the response. A location id you pass is not applied.
 
-`GET | POST https://api.piloterr.com/v2/kroger/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/kroger/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -382,7 +382,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/kroger/product` **2**, `/v2/kroger/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/kroger/product` **200**, `/v2/kroger/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Kroger API return?
 
